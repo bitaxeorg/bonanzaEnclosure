@@ -1,0 +1,929 @@
+{
+  "design": "Bonanza-Fit.scasm",
+  "solidcraft": "0.67.1",
+  "components": [
+    {
+      "name": "Parametric enclosure",
+      "source": "Bonanza-Parametric.sc",
+      "grounded": true,
+      "source_to_case_mm_rows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "bodies_placed": 3,
+      "sha256": "a02d5e803125326fa639ef8f68f10f3ab9df45b13093864495698c94ce6304cd"
+    },
+    {
+      "name": "bitaxeBonanza-1004x",
+      "source": "STEP/Electronics/bitaxeBonanza-1004x.step",
+      "grounded": true,
+      "source_to_case_mm_rows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -90.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          98.25
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -3.6
+        ]
+      ],
+      "bodies_placed": 667,
+      "step_time": "2026-12-24T12:01:42",
+      "sha256": "3f6c6eec912ddb6b0a1dea015142ea578a8fe2f045795fd9804f9cd5245d371b",
+      "import_warnings": [
+        "solid #131744: 8 edges lie off their faces' surfaces by more than 0.000002 mm: their tolerances are the gaps they have (up to 1.087e-5 mm)",
+        "solid #149107: 12 spline patches continued past their knot range to their faces' trims",
+        "solid #149107: 36 edges lie off their faces' surfaces by more than 0.00001 mm: their tolerances are the gaps they have (up to 1.371e-3 mm)",
+        "solid #163269: 1 control points of spline curves and surfaces whose polygon turned back on itself by less than 0.0002 mm moved to take the turn out",
+        "solid #163269: 31 edges lie off their faces' surfaces by more than 0.0002 mm: their tolerances are the gaps they have (up to 1.572e-2 mm)",
+        "solid #24803: 10 edges lie off their faces' surfaces by more than 0.0000005 mm: their tolerances are the gaps they have (up to 3.106e-5 mm)",
+        "solid #27754: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.451e-6 mm)",
+        "solid #31574: 63 edges lie off their faces' surfaces by more than 0.001 mm: their tolerances are the gaps they have (up to 5.469e-3 mm)",
+        "solid #44370: 72 edges lie off their faces' surfaces by more than 0.00005 mm: their tolerances are the gaps they have (up to 2.499e-3 mm)",
+        "solid #72264: 6 edges lie off their faces' surfaces by more than 0.0000005 mm: their tolerances are the gaps they have (up to 7.463e-6 mm)",
+        "solid #83014: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #83212: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #83410: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #83608: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #83806: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #84004: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #84202: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #84400: 1 faces between two edges that lie within 0.000005 mm of each other left out, the two edges made one (SMLib's check fails such a face)",
+        "solid #84655: 12 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 1.148e-6 mm)",
+        "solid 'SW3dPS-fan 60x60x25 mm_Carcasa Ventilador 60x60': needs repair before it can be modelled: SMLib's check fails it: 16 failed tests: SmTrimmingTools::Test #0 Edge/Edge Gap: Gap between edge endPoints exceeds tolerance (×8); SmBrep::Test #61 Valid: Bad Edge fails pE->ValidateGeometry(FALSE) check (×8) on edges 86, 88, 97, 182, 184, 193, 280, 328",
+        "solid 'IND-SMD_L2.0-W1.6-H1.1': needs repair before it can be modelled: SMLib's check fails it: 8 failed tests: SmEdgeuse::Test #20 Bad UVTrimCurve Near Pole: UVTrimCurve ControlPolygon turns sharply to be tangent to nearby surface pole UV boundary.  The bad turn causes tessellation and other problems (×8) on edges 344, 351, 360, 367 (×2)",
+        "solid 'XT30PW-M': needs repair before it can be modelled: SMLib's check fails it: 3 failed tests: SmBSplineCurve::Test #14 Bad CurveCusp: 3D BSplineCurve Warning: Extremely small radius of curvature on edge 534; SmBSplineCurve::Test #13 Bad CurveCusp: 2D BSplineCurve Warning: Extremely small radius of curvature on edge 534; SmBSplineCurve::Test #11 Bad SpeedPt: 2D BSplineCurve Warning: Interior 1st Deriv too slow, less than AvgSpeed/10000 on edge 534"
+      ]
+    },
+    {
+      "name": "bonanzaDisplay-v3.1",
+      "source": "STEP/Electronics/bonanzaDisplay-v3.1.step",
+      "grounded": true,
+      "source_to_case_mm_rows": [
+        [
+          -0.06104853953485688,
+          0.0,
+          0.9981347984218669,
+          79.11364045792725
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          44.123
+        ],
+        [
+          0.9981347984218669,
+          0.0,
+          0.06104853953485688,
+          34.49978271641012
+        ]
+      ],
+      "bodies_placed": 148,
+      "step_time": "2026-12-24T12:04:51",
+      "sha256": "9555b7d3a883dd9ddcdc2a69f8771fe0f2eeece01172ae717be454f529eafe78",
+      "import_warnings": [
+        "solid #111360: 8 edges lie off their faces' surfaces by more than 0.001 mm: their tolerances are the gaps they have (up to 1.452e-2 mm)",
+        "solid #155783: 82 edges lie off their faces' surfaces by more than 0.00002 mm: their tolerances are the gaps they have (up to 1.364e-3 mm)",
+        "solid #201658: 6 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 2.789e-5 mm)",
+        "solid #27248: 12 spline patches continued past their knot range to their faces' trims",
+        "solid #27248: 36 edges lie off their faces' surfaces by more than 0.00001 mm: their tolerances are the gaps they have (up to 1.371e-3 mm)",
+        "solid #280: 12 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 1.148e-6 mm)",
+        "solid 'IND-SMD_L2.0-W1.6-H1.1': needs repair before it can be modelled: SMLib's check fails it: 8 failed tests: SmEdgeuse::Test #20 Bad UVTrimCurve Near Pole: UVTrimCurve ControlPolygon turns sharply to be tangent to nearby surface pole UV boundary.  The bad turn causes tessellation and other problems (×8) on edges 344, 351, 360, 367",
+        "solid 'Flexwire': needs repair before it can be modelled: SMLib's check fails it: 4 failed tests: SmBrep::Test #0 Bad Gap: Edge/Vertex gap across Edgeuse start larger than tol (×2) on edge 6; SmBrep::Test #2 Bad Gap: Edge/Vertex gap across Edgeuse end larger than tol (×2) on edge 31"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "hatch": true,
+      "name": "01 - PCB and cooler",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            3.0
+          ]
+        }
+      ]
+    },
+    {
+      "hatch": true,
+      "name": "02 - Mounting seats",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            -1.0,
+            -0.0
+          ],
+          "origin": [
+            0.0,
+            -33.25,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "hatch": true,
+      "name": "03 - OLED flex",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            -1.0,
+            -0.0
+          ],
+          "origin": [
+            0.0,
+            -10.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "hatch": true,
+      "name": "04 - SW2 button",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            -1.0,
+            -0.0
+          ],
+          "origin": [
+            0.0,
+            -41.62,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "hatch": true,
+      "name": "05 - SW3 wheel",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            48.815
+          ]
+        }
+      ]
+    },
+    {
+      "hatch": true,
+      "name": "06 - U9 and tray support",
+      "planes": [
+        {
+          "hidden": false,
+          "id": 1,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            -4.2
+          ]
+        }
+      ]
+    }
+  ],
+  "closed_bodies": 818,
+  "body_pairs": {
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 1600,
+    "pairs_cleared": 990,
+    "pairs_excluded": 0,
+    "pairs_intersected": 610,
+    "pairs_not_checked": 0
+  },
+  "overlap_counts": {
+    "between components": 0,
+    "internal to bonanzaDisplay-v3.1": 9,
+    "internal to bitaxeBonanza-1004x": 4
+  },
+  "overlaps": [
+    {
+      "a": "bonanzaDisplay_PCB",
+      "a_part": {
+        "component": "bonanzaDisplay_PCB",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "bonanzaDisplay_PCB:1"
+        ],
+        "path_ids": [
+          391,
+          503
+        ]
+      },
+      "area_mm2": 3.919270666695175,
+      "b": "Áã¼þ8 (2)",
+      "b_part": {
+        "component": "Áã¼þ8",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "SW3 (2)",
+          "Áã¼þ8:1"
+        ],
+        "path_ids": [
+          391,
+          452,
+          454
+        ]
+      },
+      "bbox": {
+        "max": [
+          78.84981232129107,
+          36.003750000000004,
+          52.633264011517525
+        ],
+        "min": [
+          78.00555110456263,
+          35.28499999999999,
+          45.08504619771308
+        ]
+      },
+      "center": [
+        78.41937974090224,
+        35.482418769774945,
+        48.862187894383005
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.129252002950879,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "bonanzaDisplay_PCB",
+      "a_part": {
+        "component": "bonanzaDisplay_PCB",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "bonanzaDisplay_PCB:1"
+        ],
+        "path_ids": [
+          391,
+          503
+        ]
+      },
+      "area_mm2": 4918.694422311038,
+      "b": "OLED Display",
+      "b_part": {
+        "component": "OLED Display",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J1 (3)",
+          "3.12\" OLED Display v5:1",
+          "OLED Display"
+        ],
+        "path_ids": [
+          391,
+          427,
+          429,
+          431
+        ]
+      },
+      "bbox": {
+        "max": [
+          80.62033561522799,
+          44.050000000000004,
+          62.48783735740209
+        ],
+        "min": [
+          78.81981661477398,
+          -43.95000000000002,
+          34.59415147823932
+        ]
+      },
+      "center": [
+        79.71817404332153,
+        0.06128760444273218,
+        48.57209301488508
+      ],
+      "intent": "unintended",
+      "volume_mm3": 232.39590674020909,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "bonanzaDisplay_PCB",
+      "a_part": {
+        "component": "bonanzaDisplay_PCB",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "bonanzaDisplay_PCB:1"
+        ],
+        "path_ids": [
+          391,
+          503
+        ]
+      },
+      "area_mm2": 1.8494920258352285,
+      "b": "USB-C_SMD-TYPE-C-31-M-12 (15)",
+      "b_part": {
+        "component": "USB-C_SMD-TYPE-C-31-M-12",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J6 (2)",
+          "USB-C_SMD-TYPE-C-31-M-12:2"
+        ],
+        "path_ids": [
+          391,
+          393,
+          395
+        ]
+      },
+      "bbox": {
+        "max": [
+          79.45928254461643,
+          -37.696308946414135,
+          43.39875797594273
+        ],
+        "min": [
+          78.57073579584375,
+          -38.05500000000003,
+          37.10790894468646
+        ]
+      },
+      "center": [
+        79.00309016187371,
+        -37.89082503120028,
+        40.256771727279265
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.10899561673336515,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "Áã¼þ8",
+      "a_part": {
+        "component": "Áã¼þ8",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "SW3 (2)",
+          "Áã¼þ8:1"
+        ],
+        "path_ids": [
+          391,
+          452,
+          454
+        ]
+      },
+      "area_mm2": 1.2837859161283875,
+      "b": "Áã¼þ8 (2)",
+      "b_part": {
+        "component": "Áã¼þ8",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "SW3 (2)",
+          "Áã¼þ8:1"
+        ],
+        "path_ids": [
+          391,
+          452,
+          454
+        ]
+      },
+      "bbox": {
+        "max": [
+          78.33631282585729,
+          43.734987718001065,
+          52.00263174025115
+        ],
+        "min": [
+          77.38339132346258,
+          43.30944594246594,
+          45.64161345298233
+        ]
+      },
+      "center": [
+        77.85601406697675,
+        43.52651589089803,
+        48.827730973666796
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.004808715835938128,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (3)",
+      "a_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "area_mm2": 0.7469690058935872,
+      "b": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (8)",
+      "b_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "bbox": {
+        "max": [
+          77.8613821253971,
+          -3.3950000000000014,
+          39.294513380347176
+        ],
+        "min": [
+          77.33846354120001,
+          -3.594999999999999,
+          38.874025683122156
+        ]
+      },
+      "center": [
+        77.59992283329858,
+        -3.4949999999999974,
+        39.08426953173468
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.03906921470668419,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (4)",
+      "a_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "area_mm2": 0.7469690058937137,
+      "b": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (8)",
+      "b_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "bbox": {
+        "max": [
+          77.8613821253971,
+          -16.995,
+          39.29451338034727
+        ],
+        "min": [
+          77.33846354120001,
+          -17.195,
+          38.874025683122156
+        ]
+      },
+      "center": [
+        77.59992283329856,
+        -17.095,
+        39.08426953173471
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.039069214706695436,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (8)",
+      "a_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "area_mm2": 13.217077403304344,
+      "b": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0 (16)",
+      "b_part": {
+        "component": "FPC-SMD_12P-P1.00_FGS-XJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J5 (2)",
+          "FPC-SMD_12P-P1.00_FGS-XJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          437,
+          439
+        ]
+      },
+      "bbox": {
+        "max": [
+          77.86138212539713,
+          -2.6949999999999923,
+          39.29451338034732
+        ],
+        "min": [
+          77.33846354120001,
+          -17.895000000000007,
+          38.874025683122156
+        ]
+      },
+      "center": [
+        77.59748346278292,
+        -10.295000000001094,
+        39.12415288711826
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.5569243213576983,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0 (3)",
+      "a_part": {
+        "component": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J1 (2)",
+          "FPC-SMD_P0.50-30P_LCS-SJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          423,
+          425
+        ]
+      },
+      "area_mm2": 0.15976383272801042,
+      "b": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0 (29)",
+      "b_part": {
+        "component": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J1 (2)",
+          "FPC-SMD_P0.50-30P_LCS-SJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          423,
+          425
+        ]
+      },
+      "bbox": {
+        "max": [
+          77.82413258090658,
+          9.472467943448086,
+          46.09906113390632
+        ],
+        "min": [
+          76.81997021770847,
+          9.25,
+          45.9394627814073
+        ]
+      },
+      "center": [
+        77.32318701732702,
+        9.383167905601226,
+        46.00069476716117
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.0005389622819026941,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0 (7)",
+      "a_part": {
+        "component": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J1 (2)",
+          "FPC-SMD_P0.50-30P_LCS-SJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          423,
+          425
+        ]
+      },
+      "area_mm2": 0.15976383272805791,
+      "b": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0 (29)",
+      "b_part": {
+        "component": "FPC-SMD_P0.50-30P_LCS-SJ-H2.0",
+        "path": [
+          "bonanzaDisplay-v3.1:1",
+          "J1 (2)",
+          "FPC-SMD_P0.50-30P_LCS-SJ-H2.0:1"
+        ],
+        "path_ids": [
+          391,
+          423,
+          425
+        ]
+      },
+      "bbox": {
+        "max": [
+          77.82413258090658,
+          -9.25,
+          46.09906113390634
+        ],
+        "min": [
+          76.81997021770847,
+          -9.472467943448176,
+          45.9394627814073
+        ]
+      },
+      "center": [
+        77.32318701732706,
+        -9.383167905601217,
+        46.00069476716117
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.0005389622819030056,
+      "scope": "internal to bonanzaDisplay-v3.1"
+    },
+    {
+      "a": "SW-SMD_TC-S3601-3.5-260G-F0.6 (5) (bitaxeBonanza-1004x:1/SW3/SW-SMD_TC-S3601-3.5-260G-F0.6:1)",
+      "a_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW3",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          368,
+          103
+        ]
+      },
+      "area_mm2": 2.218598693472031,
+      "b": "SW-SMD_TC-S3601-3.5-260G-F0.6 (12) (bitaxeBonanza-1004x:1/SW3/SW-SMD_TC-S3601-3.5-260G-F0.6:1)",
+      "b_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW3",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          368,
+          103
+        ]
+      },
+      "bbox": {
+        "max": [
+          5.463088235294014,
+          -6.487297880751001,
+          -5.0357482570770005
+        ],
+        "min": [
+          5.313088235294003,
+          -7.087297880751009,
+          -6.394814052725001
+        ]
+      },
+      "center": [
+        5.388088235294001,
+        -6.787297880751004,
+        -5.7152811549010005
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.12231592160832619,
+      "scope": "internal to bitaxeBonanza-1004x"
+    },
+    {
+      "a": "SW-SMD_TC-S3601-3.5-260G-F0.6 (11) (bitaxeBonanza-1004x:1/SW3/SW-SMD_TC-S3601-3.5-260G-F0.6:1)",
+      "a_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW3",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          368,
+          103
+        ]
+      },
+      "area_mm2": 2.21859869347202,
+      "b": "SW-SMD_TC-S3601-3.5-260G-F0.6 (12) (bitaxeBonanza-1004x:1/SW3/SW-SMD_TC-S3601-3.5-260G-F0.6:1)",
+      "b_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW3",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          368,
+          103
+        ]
+      },
+      "bbox": {
+        "max": [
+          5.463088235294014,
+          -2.287297880750998,
+          -5.0357482570770005
+        ],
+        "min": [
+          5.313088235294003,
+          -2.8872978807510066,
+          -6.394814052725001
+        ]
+      },
+      "center": [
+        5.3880882352940045,
+        -2.5872978807510014,
+        -5.715281154901
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.12231592160832647,
+      "scope": "internal to bitaxeBonanza-1004x"
+    },
+    {
+      "a": "SW-SMD_TC-S3601-3.5-260G-F0.6 (5)",
+      "a_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW4",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          101,
+          103
+        ]
+      },
+      "area_mm2": 2.2185986934720314,
+      "b": "SW-SMD_TC-S3601-3.5-260G-F0.6 (12)",
+      "b_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW4",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          101,
+          103
+        ]
+      },
+      "bbox": {
+        "max": [
+          5.463088235294014,
+          3.905702119249,
+          -5.0357482570770005
+        ],
+        "min": [
+          5.313088235294003,
+          3.3057021192489913,
+          -6.394814052725001
+        ]
+      },
+      "center": [
+        5.388088235294001,
+        3.6057021192489964,
+        -5.7152811549010005
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.12231592160832616,
+      "scope": "internal to bitaxeBonanza-1004x"
+    },
+    {
+      "a": "SW-SMD_TC-S3601-3.5-260G-F0.6 (11)",
+      "a_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW4",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          101,
+          103
+        ]
+      },
+      "area_mm2": 2.21859869347202,
+      "b": "SW-SMD_TC-S3601-3.5-260G-F0.6 (12)",
+      "b_part": {
+        "component": "SW-SMD_TC-S3601-3.5-260G-F0.6",
+        "path": [
+          "bitaxeBonanza-1004x:1",
+          "SW4",
+          "SW-SMD_TC-S3601-3.5-260G-F0.6:1"
+        ],
+        "path_ids": [
+          5,
+          101,
+          103
+        ]
+      },
+      "bbox": {
+        "max": [
+          5.463088235294014,
+          8.105702119249003,
+          -5.0357482570770005
+        ],
+        "min": [
+          5.313088235294003,
+          7.505702119248994,
+          -6.394814052725001
+        ]
+      },
+      "center": [
+        5.3880882352940045,
+        7.805702119248999,
+        -5.715281154901
+      ],
+      "intent": "unintended",
+      "volume_mm3": 0.12231592160832641,
+      "scope": "internal to bitaxeBonanza-1004x"
+    }
+  ],
+  "clearance_method": "Minimum distances from the placed KiCad STEP solids to the revised case STEP using Open CASCADE. All distances are static.",
+  "minimum_gaps_mm": {
+    "OLED_flex_left": 0.3666359,
+    "OLED_flex_right": 0.3666359,
+    "SW2_terminal": 0.43,
+    "SW3": 0.44,
+    "U9_package": 0.561038,
+    "U9_nearest_lead": 0.5716683
+  }
+}

@@ -1,0 +1,14 @@
+.DS_Store
+.~*.lock
+*.bak
+/History/
+/Video/
+/README-local.md
+
+# Original Onshape imports kept alongside the current design
+/Enclosure.sc
+/bitaxeBonanza1004-dev-case*.sc
+/Parts/
+/Electronics/*.sc
+/Electronics/import-checks.json
+/STEP/*.step
